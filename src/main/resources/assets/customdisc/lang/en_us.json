@@ -1,0 +1,15 @@
+{
+  "item.customdisc.youtube_disc": "YouTube Disc",
+  "item.customdisc.mp3_player": "MP3 Player",
+  "subtitles.customdisc.silence": "Silence",
+  "gui.customdisc.mp3.title": "MP3 Player",
+  "gui.customdisc.mp3.link": "YouTube link",
+  "gui.customdisc.mp3.hint": "Paste a YouTube link here...",
+  "gui.customdisc.mp3.paste": "Paste",
+  "gui.customdisc.mp3.play": "Play",
+  "gui.customdisc.mp3.pause": "Pause",
+  "gui.customdisc.mp3.resume": "Resume",
+  "gui.customdisc.mp3.stop": "Stop",
+  "gui.customdisc.mp3.done": "Done",
+  "advancements.customdisc.mp3_player": "MP3 Player"
+}

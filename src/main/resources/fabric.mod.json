@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "customdisc",
+  "version": "${version}",
+  "name": "Custom Disc",
+  "description": "YouTube music discs and an MP3 Player item.",
+  "authors": ["You"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.customdisc.CustomDiscMod"],
+    "client": ["com.customdisc.client.CustomDiscClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

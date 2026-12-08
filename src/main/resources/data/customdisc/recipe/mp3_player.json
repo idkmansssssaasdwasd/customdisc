@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "I": "minecraft:iron_ingot",
+    "J": "minecraft:jukebox",
+    "R": "minecraft:redstone"
+  },
+  "pattern": [
+    "I I",
+    "IJI",
+    "IRI"
+  ],
+  "result": { "id": "customdisc:mp3_player", "count": 1 }
+}

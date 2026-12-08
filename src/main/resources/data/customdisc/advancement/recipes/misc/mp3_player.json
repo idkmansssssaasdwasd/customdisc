@@ -1,0 +1,15 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "trigger": "minecraft:recipe_unlocked",
+      "conditions": { "recipe": "customdisc:mp3_player" }
+    },
+    "has_jukebox": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": { "items": [ { "items": "minecraft:jukebox" } ] }
+    }
+  },
+  "requirements": [ [ "has_the_recipe", "has_jukebox" ] ],
+  "rewards": { "recipes": [ "customdisc:mp3_player" ] }
+}

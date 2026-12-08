@@ -1,0 +1,5 @@
+{
+  "silence": {
+    "sounds": [ { "name": "minecraft:random/click", "volume": 0.0 } ]
+  }
+}
