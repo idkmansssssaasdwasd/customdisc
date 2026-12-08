@@ -22,12 +22,11 @@ jobs:
         with:
           gradle-version: 9.2.1
 
-      # Create the Gradle wrapper in an empty folder, so this step never has to
-      # read your build.gradle, then copy it into the project.
       - name: Create Gradle wrapper
         run: |
           mkdir -p /tmp/wrapper-gen
           cd /tmp/wrapper-gen
+          echo "rootProject.name = 'wrapper-gen'" > settings.gradle
           gradle wrapper --gradle-version 9.2.1
           cd "$GITHUB_WORKSPACE"
           cp /tmp/wrapper-gen/gradlew /tmp/wrapper-gen/gradlew.bat .
